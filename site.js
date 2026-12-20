@@ -19,7 +19,7 @@ sections.forEach((s,i)=>{
 document.querySelectorAll('[data-link]').forEach(a=>{
  const w=works[a.dataset.link];a.href=w[4]==null?w[3]:'https://my.feishu.cn/wiki/'+w[3];a.target='_blank';a.rel='noopener'
 })
-for(const link of nav.children) link.insertAdjacentHTML('beforeend',`<svg aria-hidden="true" class="berry" viewBox="0 0 64 64"><path fill="#0036c9" stroke="none" d="M61 12 49 20Q47 27 39 32Q32 53 6 59Q22 50 25 35L5 40 16 32 2 27 26 28Q20 16 6 5Q28 9 37 21Q41 14 48 16Z"/><circle cx="45" cy="20" r="1.4" fill="white" stroke="none"/></svg>`)
+for(const link of nav.children) link.insertAdjacentHTML('beforeend',`<svg aria-hidden="true" class="berry" viewBox="7 8 29 29" style="transform:none"><path fill="#0036c9" stroke="none" fill-rule="evenodd" d="M34 10L30 14Q29 17 26 19Q25 29 14 35Q20 30 20 23L19 23L12 27L16 22L9 22L20 20Q16 15 9 11.5Q18 12 24 16Q25 13 28 13ZM27 14.7a.65.65 0 1 0 1.3 0a.65.65 0 1 0-1.3 0"/></svg>`)
 const menu=document.querySelector('#menu')
 function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰';if(open)highlight()}
 menu.onclick=()=>toggle(!nav.classList.contains('open'))

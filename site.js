@@ -19,7 +19,8 @@ sections.forEach((s,i)=>{
 document.querySelectorAll('[data-link]').forEach(a=>{
  const w=works[a.dataset.link];a.href=w[4]==null?w[3]:'https://my.feishu.cn/wiki/'+w[3];a.target='_blank';a.rel='noopener'
 })
-for(const [i,link] of [...nav.children].entries()) link.insertAdjacentHTML('beforeend',`<svg aria-hidden="true" class="berry" viewBox="883 41 114 114" style="transform:none;overflow:hidden"><defs><filter id="bird-${i}" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 .19  0 0 0 0 .78  -1.48 0 0 0 1.38"/></filter></defs><g filter="url(#bird-${i})"><image href="assets/orbit.png" width="1254" height="1254"/></g></svg>`)
+const fourPointStar='M0 -24 C3 -6 6 -3 24 0 C6 3 3 6 0 24 C-3 6 -6 3 -24 0 C-6 -3 -3 -6 0 -24Z'
+for(const link of nav.children) link.insertAdjacentHTML('beforeend',`<svg aria-hidden="true" class="berry" viewBox="-28 -28 56 56" style="transform:none"><path d="${fourPointStar}" fill="#002fa7" stroke="none"/></svg>`)
 const menu=document.querySelector('#menu')
 function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰';if(open)highlight()}
 menu.onclick=()=>toggle(!nav.classList.contains('open'))
@@ -76,6 +77,7 @@ document.body.insertAdjacentHTML('afterbegin',`<svg class="painting" aria-hidden
 </g>
 <ellipse cx="1197" cy="195" rx="237" ry="52" transform="rotate(-26 1197 195)" stroke="#151515" fill="none"/>
 <circle cx="1391" cy="85" r="7"/>
+<path d="${fourPointStar}" transform="translate(1352 310) scale(1.14)" fill="#002fa7" stroke="white" stroke-width="3.5" stroke-linejoin="round"/>
 </g></g>
 <g id="paperclip"><g transform="rotate(-10) scale(.92)"><g stroke="#123bcd" fill="none" stroke-width="3" stroke-linejoin="round"><path d="M-23 1l2-24 42 2 2 21z M-11 -3Q-5 10-14 24Q-16 33 1 32T14 23Q6 8 12-4Z"/></g></g></g>
 </svg>`)

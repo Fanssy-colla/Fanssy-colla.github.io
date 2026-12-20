@@ -19,7 +19,7 @@ sections.forEach((s,i)=>{
 document.querySelectorAll('[data-link]').forEach(a=>{
  const w=works[a.dataset.link];a.href=w[4]==null?w[3]:'https://my.feishu.cn/wiki/'+w[3];a.target='_blank';a.rel='noopener'
 })
-for(const link of nav.children) link.insertAdjacentHTML('beforeend',`<svg aria-hidden="true" class="berry" viewBox="7 8 29 29" style="transform:none"><path fill="#0036c9" stroke="none" fill-rule="evenodd" d="M34 10L30 14Q29 17 26 19Q25 29 14 35Q20 30 20 23L19 23L12 27L16 22L9 22L20 20Q16 15 9 11.5Q18 12 24 16Q25 13 28 13ZM27 14.7a.65.65 0 1 0 1.3 0a.65.65 0 1 0-1.3 0"/></svg>`)
+for(const [i,link] of [...nav.children].entries()) link.insertAdjacentHTML('beforeend',`<svg aria-hidden="true" class="berry" viewBox="883 41 114 114" style="transform:none;overflow:hidden"><defs><filter id="bird-${i}" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 .19  0 0 0 0 .78  -1.48 0 0 0 1.38"/></filter></defs><g filter="url(#bird-${i})"><image href="assets/orbit.png" width="1254" height="1254"/></g></svg>`)
 const menu=document.querySelector('#menu')
 function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰';if(open)highlight()}
 menu.onclick=()=>toggle(!nav.classList.contains('open'))

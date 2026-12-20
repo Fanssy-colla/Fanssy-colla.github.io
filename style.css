@@ -147,11 +147,11 @@ h2:after{display:block;position:static;content:attr(x);height:12px;width:12px;bo
 #work .doc:after{content:' ↓'}
 #work p{margin-bottom:13px}
 #work p:nth-of-type(3) b,#work p:nth-of-type(5) b{background:linear-gradient(transparent 60%,#dcdcdc 60%)}
-#work p:nth-of-type(3),#work p:nth-of-type(5){margin-top:18px;margin-bottom:6px;font-size:18px}
+#work p:nth-of-type(3),#work p:nth-of-type(5){margin-top:18px;margin-bottom:6px;font-size:inherit}
 header{box-shadow:inset 0 -1px #1630b32e}
 #work,#projects,#games{background-color:transparent;border-bottom:1px solid #1630b32e;background-image:linear-gradient(#355fe011 1px,transparent 1px),linear-gradient(90deg,#355fe011 1px,transparent 1px);background-size:24px 24px}
 nav a.active:after{display:none}
-nav .berry{width:28px;height:28px;stroke:#2048b8;stroke-width:2.4;margin-left:auto;transform:rotate(12deg)}
+nav .berry{width:28px;height:28px;stroke:#2048b8;stroke-width:2.4;margin-left:auto;transform:rotate(-12deg)}
 nav:before{background:linear-gradient(170deg,#ffffffed 0%,#ffffff38 24%,transparent 50%,#ffffff5c 96%),radial-gradient(ellipse at 40% 110%,#94bdff 0%,transparent 70%),#c6dcffed;border:1px solid #ffffffbb;box-shadow:inset 1px 1px 2px #fff,inset 0 -2px 3px #fff9,inset 0 0 8px #5688edaa,0 5px 13px #00136345;backdrop-filter:blur(15px) saturate(170%)}
 
 svg.painting{width:100%;overflow:hidden}

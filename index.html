@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>谢语凡的个人主页</title><meta name="site-revision" content="2026122101">
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>谢语凡的个人主页</title><meta name="site-revision" content="2026122102">
 <script>
 (() => {
   if (!/^https?:$/.test(location.protocol)) return
@@ -30,13 +30,15 @@
 })()
 </script><link rel="stylesheet" href="style.css?v=ae3605c"><style>
 .line .contact-item{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
-.line .copy-contact{color:var(--blue,#334fff);font:inherit;font-size:13px;padding:3px 5px;border:1px solid currentColor;border-radius:5px}
-.line .copy-contact:hover{background:#edf1ff}
+.line .copy-contact{display:inline-grid;place-items:center;width:28px;height:28px;margin-inline:-4px;border:0;background:transparent;color:#b0b5bd;transition:color .15s}
+.line .copy-contact:is(:hover,:focus-visible){color:#747b86}
+.copy-contact .tick,.copy-contact.copied g{display:none}
+.copy-contact.copied .tick{display:block;color:#688b79}
 </style></head>
 <body><aside><a class="identity" href="#top"><img src="assets/avatar.png" alt="个人头像"><strong>谢语凡</strong><small>武汉理工大学（211）</small></a>
 <button id="menu" aria-label="导航菜单" aria-expanded="false" aria-controls="nav">☰</button><nav id="nav"></nav>
 <div class="contact"><div><a href="tel:17786631231">手机：17786631231</a></div><div><a href="mailto:3505178929@qq.com">邮箱：3505178929@qq.com</a></div></div></aside>
-<main id="top"><header><div><h1>求职意向：游戏外观资源策划</h1><div class="line"><span class="contact-item"><a href="tel:17786631231">手机：17786631231</a><button type="button" class="copy-contact" aria-label="复制手机号" aria-live="polite">复制</button></span><span class="contact-item"><a href="mailto:3505178929@qq.com">邮箱：3505178929@qq.com</a><button type="button" class="copy-contact" aria-label="复制邮箱地址" aria-live="polite">复制</button></span><a href="assets/resume.pdf" download="谢语凡-游戏外观资源策划.pdf">下载简历</a></div></div></header>
+<main id="top"><header><div><h1>求职意向：游戏外观资源策划</h1><div class="line"><span class="contact-item"><a href="tel:17786631231">手机：17786631231</a><button type="button" class="copy-contact" aria-label="复制手机号" aria-live="polite"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g><rect x="8.5" y="8.5" width="12.5" height="13" rx="2.4"/><path d="M5 15.5A2.5 2.5 0 0 1 2.5 13V5A2.5 2.5 0 0 1 5 2.5h8A2.5 2.5 0 0 1 15.5 5"/></g><path class="tick" d="m4.5 12 5 5L20 6.5"/></svg></button></span><span class="contact-item"><a href="mailto:3505178929@qq.com">邮箱：3505178929@qq.com</a><button type="button" class="copy-contact" aria-label="复制邮箱地址" aria-live="polite"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g><rect x="8.5" y="8.5" width="12.5" height="13" rx="2.4"/><path d="M5 15.5A2.5 2.5 0 0 1 2.5 13V5A2.5 2.5 0 0 1 5 2.5h8A2.5 2.5 0 0 1 15.5 5"/></g><path class="tick" d="m4.5 12 5 5L20 6.5"/></svg></button></span><a href="assets/resume.pdf" download="谢语凡-游戏外观资源策划.pdf">下载简历</a></div></div></header>
 <section id="work"><div><h2>作品集</h2>
 <p><a data-link="1">角色美术作品集 PDF</a>　<a data-link="0">《我的海盐小岛》在线试玩</a></p>
 <p><b>策划案：</b></p>
@@ -95,11 +97,15 @@ document.querySelectorAll('.copy-contact').forEach(button=>{
     clearTimeout(timer)
     try {
       await navigator.clipboard.writeText(value)
-      button.textContent='已复制'
+      button.classList.add('copied')
+      button.setAttribute('aria-label','已复制')
     } catch {
       window.prompt('请手动复制',value)
     }
-    timer=setTimeout(()=>button.textContent='复制',1600)
+    timer=setTimeout(()=>{
+      button.classList.remove('copied')
+      button.setAttribute('aria-label',link.protocol==='tel:'?'复制手机号':'复制邮箱地址')
+    },1600)
   })
 })
 </script></body></html>

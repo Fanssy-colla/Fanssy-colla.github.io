@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>谢语凡的个人主页</title><meta name="site-revision" content="2026122302">
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>谢语凡的个人主页</title><meta name="site-revision" content="2026122303">
 <script>
 (() => {
   if (!/^https?:$/.test(location.protocol)) return
@@ -34,24 +34,38 @@
 .line .copy-contact:is(:hover,:focus-visible){color:#747b86}
 .copy-contact .tick,.copy-contact.copied g{display:none}
 .copy-contact.copied .tick{display:block;color:#688b79}
-#work a[data-link="2"]:first-child{margin-left:-.5em}
+#work .work-copy p{margin:0 0 12px;line-height:1.7;font-size:inherit}
+#work .work-copy .bracket{margin-left:-.5em}
+#work .duo{display:grid;grid-template-columns:15em auto;align-items:start;justify-items:start}
+#work>div{display:grid;grid-template-columns:minmax(0,1fr) min(30%,370px);gap:42px;align-items:center}
+.art-preview{margin:0;position:relative;max-width:410px}
+.art-preview span{display:block;overflow:hidden;aspect-ratio:2.08}
+.art-preview img{display:block;width:100%;height:auto}
+.art-preview svg{width:22%;position:absolute;right:-6%;top:-10%;pointer-events:none}
+.art-preview figcaption{font-size:13px;color:#606776;margin-top:7px;text-align:left}
+#work .art-preview a:after{display:none}
+@media(max-width:1240px){#work>div{grid-template-columns:100%;gap:26px}.art-preview{width:90%}}
+@media(max-width:660px){#work .duo{grid-template-columns:100%;row-gap:12px}}
 </style></head>
 <body><aside><a class="identity" href="#top"><img src="assets/avatar.png" alt="个人头像"><strong>谢语凡</strong><small>武汉理工大学（211）</small></a>
 <button id="menu" aria-label="导航菜单" aria-expanded="false" aria-controls="nav">☰</button><nav id="nav"></nav>
 <div class="contact"><div><a href="tel:17786631231">手机：17786631231</a></div><div><a href="mailto:3505178929@qq.com">邮箱：3505178929@qq.com</a></div></div></aside>
-<main id="top"><header><div><h1>求职意向：游戏外观资源策划</h1><script>if (new URLSearchParams(location.search).get('role') === 'minigame') document.querySelector('main header h1').textContent = '求职意向：Minigame制作方向：用AI做出好玩的游戏'</script><div class="line"><span class="contact-item"><a href="tel:17786631231">手机：17786631231</a><button type="button" class="copy-contact" aria-label="复制手机号" aria-live="polite"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g><rect x="8.5" y="8.5" width="12.5" height="13" rx="2.4"/><path d="M5 15.5A2.5 2.5 0 0 1 2.5 13V5A2.5 2.5 0 0 1 5 2.5h8A2.5 2.5 0 0 1 15.5 5"/></g><path class="tick" d="m4.5 12 5 5L20 6.5"/></svg></button></span><span class="contact-item"><a href="mailto:3505178929@qq.com">邮箱：3505178929@qq.com</a><button type="button" class="copy-contact" aria-label="复制邮箱地址" aria-live="polite"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g><rect x="8.5" y="8.5" width="12.5" height="13" rx="2.4"/><path d="M5 15.5A2.5 2.5 0 0 1 2.5 13V5A2.5 2.5 0 0 1 5 2.5h8A2.5 2.5 0 0 1 15.5 5"/></g><path class="tick" d="m4.5 12 5 5L20 6.5"/></svg></button></span><a href="assets/resume.pdf?v=6d477c94" download="谢语凡-游戏外观资源策划.pdf">下载简历</a></div></div></header><script>if (new URLSearchParams(location.search).get('role') === 'minigame') {const link = document.querySelector('main header a[download]'); link.href = 'assets/resume-minigame.pdf?v=9b6aa9bc'; link.download = '谢语凡-星跃训练营简历.pdf'}</script>
-<section id="work"><div><h2>作品集</h2>
-<p><a data-link="1">角色美术作品集 PDF</a>　<a data-link="0">《我的海盐小岛》在线试玩</a></p>
+<main id="top"><header><div><h1>求职意向：游戏外观资源策划</h1><script>if (new URLSearchParams(location.search).get('role') === 'minigame') document.querySelector('main header h1').textContent = '求职意向：Minigame制作方向：用AI做出好玩的游戏'</script><div class="line"><span class="contact-item"><a href="tel:17786631231">手机：17786631231</a><button type="button" class="copy-contact" aria-label="复制手机号" aria-live="polite"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g><rect x="8.5" y="8.5" width="12.5" height="13" rx="2.4"/><path d="M5 15.5A2.5 2.5 0 0 1 2.5 13V5A2.5 2.5 0 0 1 5 2.5h8A2.5 2.5 0 0 1 15.5 5"/></g><path class="tick" d="m4.5 12 5 5L20 6.5"/></svg></button></span><span class="contact-item"><a href="mailto:3505178929@qq.com">邮箱：3505178929@qq.com</a><button type="button" class="copy-contact" aria-label="复制邮箱地址" aria-live="polite"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g><rect x="8.5" y="8.5" width="12.5" height="13" rx="2.4"/><path d="M5 15.5A2.5 2.5 0 0 1 2.5 13V5A2.5 2.5 0 0 1 5 2.5h8A2.5 2.5 0 0 1 15.5 5"/></g><path class="tick" d="m4.5 12 5 5L20 6.5"/></svg></button></span><a href="assets/resume.pdf?v=21196f16" download="谢语凡-游戏外观资源策划.pdf">下载简历</a></div></div></header><script>if (new URLSearchParams(location.search).get('role') === 'minigame') {const link = document.querySelector('main header a[download]'); link.href = 'assets/resume-minigame.pdf?v=9b6aa9bc'; link.download = '谢语凡-星跃训练营简历.pdf'}</script>
+<section id="work"><div><div class="work-copy"><h2>作品集</h2>
+<p class="duo"><a data-link="1">游戏角色原画作品集PDF</a><a class="bracket" data-link="0">《我的海盐小岛》在线试玩</a></p>
 <p><b>策划案：</b></p>
 <p><a href="https://my.feishu.cn/wiki/GcUbw06DUi7yphkR5RFc9YITneh" target="_blank" rel="noopener">薇瑞缇「长夜残响」直售套装资源策划案</a></p>
 <p><a href="https://my.feishu.cn/wiki/VcrswF2MGiQtjJkWDYScpmAKnzh" target="_blank" rel="noopener">云遥「云间驿」通行证套装资源策划案</a></p>
-<p><a href="https://my.feishu.cn/wiki/RyY6wjWLOirfA3kUNcqc0cDEnVd" target="_blank" rel="noopener">实验体2000「军械维修师」活动套装资源策划案</a></p>
-<p><a data-link="2">《我的海盐小岛》游戏策划案</a>　<a data-link="5">demo video</a></p>
+<p><a href="https://my.feishu.cn/wiki/RyY6wjWLOirfA3kUNcqc0cDEnVd" target="_blank" rel="noopener">实验体2000「末日之都」活动套装资源策划案</a></p>
+<p class="duo"><a class="bracket" data-link="2">《我的海盐小岛》游戏策划案</a><a data-link="5">demo video</a></p>
 <p><b>游戏拆解和分析：</b></p>
-<p><a href="https://my.feishu.cn/wiki/Tz8pw0Gr8im377kMrO5cwCopnS9" target="_blank" rel="noopener">《燕云十六声》外观资源拆解</a> 从六款套装的造型、拆分方式与获取成本，分析单件搭配价值。</p>
-<p><a data-link="3">《星露谷物语》农业生产与资源循环</a> 分析播种时机、收获次数与下一轮投入的关系。</p>
-<p><a data-link="4">《舒舒服服小岛时光》海岛场景与整体体验</a> 从一次出游的路线观察场景如何串联骑行、钓鱼和休息。</p>
-</div></section>
+<p><a class="bracket" href="https://my.feishu.cn/wiki/Tz8pw0Gr8im377kMrO5cwCopnS9" target="_blank" rel="noopener">《燕云十六声》外观资源拆解</a> 从六款套装的造型、拆分方式与获取成本，分析单件搭配价值。</p>
+<p><a class="bracket" data-link="3">《星露谷物语》农业生产与资源循环</a> 分析播种时机、收获次数与下一轮投入的关系。</p>
+<p><a class="bracket" data-link="4">《舒舒服服小岛时光》海岛场景与整体体验</a> 从一次出游的路线观察场景如何串联骑行、钓鱼和休息。</p>
+</div>
+<figure class="art-preview"><a href="assets/art.pdf" target="_blank" rel="noopener" aria-label="浏览游戏角色原画作品集"><span><img alt="云遥原画"></span><span><img alt="薇瑞缇原画"></span></a>
+<svg viewBox="0 0 94 82" aria-hidden="true" fill="none" stroke="#1444d5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 34Q43 20 86 5L65 67 42 50 30 64 29 42 6 34ZM30 43 84 7 39 48 65 66M40 48 30 64"/><path stroke-width="2" d="M24 69Q20 75 11 75M7 74 3 72"/></svg>
+<figcaption>游戏角色原画作品集</figcaption></figure></div></section>
 <section id="education"><div><h2>教育背景</h2>
 <p><b>武汉理工大学（211）</b>：动画系漫画插画方向（硕士在读，2025.09–2028.06）　绩点：4.71</p>
 <p>A 类推免，2025 年推免至本校动画系漫画插画方向。</p>
@@ -88,6 +102,11 @@
 <ul>
 <li><b>武侠开放世界RPG：</b>《燕云十六声》800h+，风华值7w+</li>
 <li><b>MMORPG：</b>《逆水寒》1000h+，手游开服玩家，大理地图及此前探索外观全收集</li>
+<li><b>MOBA：</b>《王者荣耀》50h+</li>
+<li><b>回合制 RPG：</b>《阴阳师》50h+</li>
+<li><b>休闲跑酷：</b>《天天酷跑》200h+</li>
+<li><b>生活模拟：</b>《朋友收集梦想生活》100h+</li>
+<li><b>卡牌对战：</b>《哈利波特魔法觉醒》500h+，首席决斗家</li>
 <li><b>非对称竞技：</b>《第五人格》50h+，摸金模式爱好者</li>
 <li><b>模拟经营：</b>《沙威玛传奇》全通关；《星露谷物语》《舒舒服服小岛时光》长期休闲玩家</li>
 <li><b>策略塔防：</b>《植物大战僵尸》经典版全通关；《保卫萝卜4》100h+，全通关</li>
@@ -95,7 +114,7 @@
 <li><b>多人合作恐怖：</b>《致命公司》100h+</li>
 </ul></div></section>
 <section id="skills"><div><h2>相关技能</h2><ul><li><b>AI 工具：</b>Codex、Liblib、Meshy、Tripo</li><li><b>编程技能：</b>JavaScript、HTML/CSS、Three.js（AI 辅助开发）</li><li><b>二维美术：</b>Photoshop、CSP、SAI</li><li><b>三维制作：</b>Maya、Blender、ZBrush</li><li><b>动画与剪辑：</b>After Effects、Premiere Pro</li><li><b>英语：</b>CET-4</li></ul></div></section>
-<footer><a href="#top">返回顶部 ↑</a></footer></main><dialog><button aria-label="关闭">×</button><img src="assets/title.jpg" alt="游戏开始页面"></dialog><script src="site.js?v=752e5e7"></script><script>
+<footer><a href="#top">返回顶部 ↑</a></footer></main><dialog><button aria-label="关闭">×</button><img src="assets/title.jpg" alt="游戏开始页面"></dialog><script src="site.js?v=2026122303"></script><script>
 document.querySelectorAll('.copy-contact').forEach(button=>{
   const link=button.previousElementSibling
   const value=link.getAttribute('href').split(':')[1]

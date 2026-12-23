@@ -1,6 +1,6 @@
 const works=[
  ['我的海盐小岛','在线试玩','title','https://clever-dango-74c822.netlify.app/'],
- ['角色美术作品集','原画 · PDF','art','assets/art.pdf'],
+ ['游戏角色原画作品集','原画 · PDF','art','assets/art.pdf'],
  ['我的海盐小岛','游戏策划案','title','SeHKwqMSFi4Rfnk4OmhcRzb9nzh',2],
  ['星露谷物语','农业生产与资源循环','01','LrOEw4y4ziZyy4kR7ndcnG1Qnvd',0],
  ['舒舒服服小岛时光','海岛场景与整体体验','02','XoWAwOM4riMi6ak8ziEc9c6pnhg',1],
@@ -91,9 +91,9 @@ function positionArt(){
  const rect=work.getBoundingClientRect(),width=rect.width
  const top=work.offsetTop,bottom=top+work.offsetHeight
  const small=width<820
- const scale=small ? Math.min(.58,width/850) : Math.min(1,(width-610)/550)
+ const scale=small ? Math.min(.41,width/1000) : Math.min(.65,(width-610)/710,top/340)
  const x=small ? rect.left+width/2 : rect.right-240*scale
- const y=small ? top-190*scale-12 : 200*scale
+ const y=small ? top-190*scale-12 : Math.max(105*scale,top*.50)
  document.querySelector('#sphere').setAttribute('transform',`translate(${x} ${y}) scale(${scale}) translate(-1200 -200)`)
  document.querySelector('#paperclip').setAttribute('transform',`translate(${small?rect.right-48:rect.left+width*646/1160} ${top}) scale(${small?.72:1})`)
  const height = 64*Math.min(1,width/700)
@@ -156,3 +156,20 @@ for(const [id,path] of Object.entries(sketches)){
     panel.insertAdjacentHTML('beforeend','<svg aria-hidden="true" class="margin-clip" viewBox="-30 -30 60 70">'+document.querySelector('#paperclip g g').outerHTML+'</svg>')
   }
 }
+
+// Use the two original embedded JPEG streams in the portfolio, without recompression.
+async function renderPortfolio(){
+ const panel=document.querySelector('.art-preview')
+ try{
+  const response=await fetch('assets/art.pdf')
+  if(!response.ok)throw Error()
+  const file=await response.blob()
+  for(const [i,[start,size]] of [[287,3842620],[3843070,6103275]].entries()){
+   const img=panel.querySelectorAll('img')[i]
+   img.src=URL.createObjectURL(file.slice(start,start+size,'image/jpeg'))
+   await img.decode()
+   URL.revokeObjectURL(img.src)
+  }
+ }catch{panel.hidden=true}
+}
+renderPortfolio()

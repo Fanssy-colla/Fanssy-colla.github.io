@@ -10,6 +10,7 @@ const nav=document.querySelector('nav'),sections=[...document.querySelectorAll('
 const icons=['M3 8h18v12H3z M8 8V4h8v4 M3 13h18 M12 12v3','M2 9l10-5 10 5-10 5z M6 11v6l6 3 6-3v-6 M22 9v8','M3 5h7l2 3h9v12H3z','M8 6h8q4 0 5 7l1 5q-1 4-5-1l-1-2H8l-2 3q-4 4-4-1l1-5q1-6 5-6z M6 11h4 M8 9v4 M15 12h1 M18 10h1','M12 2l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z']
 icons.push('M7 3h10v6a5 5 0 0 1-10 0z M7 5H3q0 6 4 6 M17 5h4q0 6-4 6 M12 14v6 M7 21h10')
 icons.splice(3,0,icons.pop())
+icons.splice(1,0,'M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z')
 sections.forEach((s,i)=>{
  s.dataset.index=String(i+1).padStart(2,"0")
  const icon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[i]+'"/></svg>'

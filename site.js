@@ -11,6 +11,7 @@ const icons=['M3 8h18v12H3z M8 8V4h8v4 M3 13h18 M12 12v3','M2 9l10-5 10 5-10 5z 
 icons.push('M7 3h10v6a5 5 0 0 1-10 0z M7 5H3q0 6 4 6 M17 5h4q0 6-4 6 M12 14v6 M7 21h10')
 icons.splice(3,0,icons.pop())
 icons.splice(1,0,'M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z')
+icons.splice(3,0,'M4 4h16v16H4z M8 2v4 M16 2v4 M4 9h16 M8 14l3 3 5-5')
 sections.forEach((s,i)=>{
  s.dataset.index=String(i+1).padStart(2,"0")
  const icon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[i]+'"/></svg>'
